@@ -1,0 +1,11 @@
+"Study","Model","PromptConfig","Total","Events","Accuracy Rate Type","Risk Level","AccType","RiskLevel","source_row"
+"Abdullahi 2023","Bard","Approach 2",2,2,"Top-1 Accuracy","High risk","Top-1 Accuracy","High risk",363
+"Abdullahi 2023","GPT-4","Approach 2",2,2,"Top-1 Accuracy","High risk","Top-1 Accuracy","High risk",364
+"Abdullahi 2023","ChatGPT-3.5","Approach 2",2,2,"Top-1 Accuracy","High risk","Top-1 Accuracy","High risk",365
+"Abdullahi 2023","Bard","Approach 3",2,2,"Top-1 Accuracy","High risk","Top-1 Accuracy","High risk",366
+"Abdullahi 2023","GPT-4","Approach 3",2,1,"Top-1 Accuracy","High risk","Top-1 Accuracy","High risk",367
+"Abdullahi 2023","ChatGPT-3.5","Approach 3",2,2,"Top-1 Accuracy","High risk","Top-1 Accuracy","High risk",368
+"Abdullahi 2023","Bard","majority voting",2,2,"Top-1 Accuracy","High risk","Top-1 Accuracy","High risk",369
+"Abdullahi 2023","GPT-4","majority voting",2,2,"Top-1 Accuracy","High risk","Top-1 Accuracy","High risk",370
+"Abdullahi 2023","ChatGPT-3.5","majority voting",2,2,"Top-1 Accuracy","High risk","Top-1 Accuracy","High risk",371
+"Zelin 2024","GPT-3.5","Prompt 2",30,7,"Top-1 Accuracy","High risk","Top-1 Accuracy","High risk",372

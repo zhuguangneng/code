@@ -1,0 +1,183 @@
+POST HOC MULTIVARIABLE META-REGRESSION
+Contamination risk and model generation
+
+SOURCE
+C:\Users\xc\OneDrive\桌面\科研\数字医学Meta分析\写作\meta分析\鉴别诊断排名研究\率的效应量提取-好的一版.xlsx
+
+DATA FLOW
+All Top-1 rows: 203 
+Excluded alternative configurations: 10 
+Primary dataset after exclusions: 193 effects from 40 studies
+Primary High/Low-risk regression dataset: 192 effects from 39 studies
+Medium-risk observations excluded from primary regression: 1 
+
+CELL COUNTS
+ RiskLevel model_generation N_effects N_studies
+ High risk              New        34        13
+ High risk              Old        90        18
+  Low risk              New        35        14
+  Low risk              Old        33        14
+
+CODING
+risk_binary: High risk = 0 (reference), Low risk = 1
+gen_binary: Old = 0 (reference), New = 1
+Effect size: logit accuracy after adding 0.5 to Events and 1 to Total
+Random effects: Study / effect_id
+Primary inference for interpretation: study-clustered CR2 with Satterthwaite df
+
+MAIN-EFFECTS MODEL: CONVENTIONAL MODEL-BASED INFERENCE
+        term   beta_logit        SE  df           t          p CI_lower_logit
+     intrcpt -0.368239484 0.2289456  36 -1.60841492 0.11648040    -0.83256264
+ risk_binary  0.005385479 0.2013050 189  0.02675284 0.97868510    -0.39170770
+  gen_binary  0.365304777 0.1418502 189  2.57528519 0.01078009     0.08549173
+ CI_upper_logit        OR OR_CI_lower OR_CI_upper
+     0.09608367 0.6919515   0.4349333    1.100851
+     0.40247866 1.0054000   0.6759016    1.495527
+     0.64511783 1.4409531   1.0892525    1.906212
+
+MAIN-EFFECTS MODEL: STUDY-CLUSTERED CR2 INFERENCE
+        term   beta_logit    SE_CR2       t_CR2 df_Satterthwaite      p_CR2
+     intrcpt -0.368239484 0.2424598 -1.51876497        24.524504 0.14160920
+ risk_binary  0.005385479 0.2312066  0.02329293         3.502871 0.98268170
+  gen_binary  0.365304777 0.1279936  2.85408686        10.998081 0.01568414
+ CI_lower_logit CI_upper_logit        OR OR_CI_lower OR_CI_upper
+    -0.86808621      0.1316072 0.6919515   0.4197541    1.140660
+    -0.67412312      0.6848941 1.0054000   0.5096031    1.983562
+     0.08358682      0.6470227 1.4409531   1.0871796    1.909846
+
+CR2 joint test of risk and generation moderators:
+ test Fstat df_num df_denom p_val sig
+  HTZ  3.47      2     5.59 0.105    
+
+Residual variance components:
+[1] 1.3381643 0.3600038
+Omnibus conventional moderator test: QM = 3.326791 , df = 2,189 , p = 0.03802272 
+
+INTERACTION MODEL: CONVENTIONAL MODEL-BASED INFERENCE
+                   term  beta_logit        SE  df          t          p
+                intrcpt -0.38395383 0.2287213  35 -1.6786974 0.10211905
+            risk_binary  0.08163989 0.2325050 188  0.3511317 0.72588272
+             gen_binary  0.42097586 0.1681641 188  2.5033630 0.01315375
+ risk_binary:gen_binary -0.17897488 0.2856222 188 -0.6266140 0.53167242
+ CI_lower_logit CI_upper_logit        OR OR_CI_lower OR_CI_upper
+    -0.84828274     0.08037508 0.6811629   0.4281495    1.083693
+    -0.37701411     0.54029389 1.0850650   0.6859064    1.716511
+     0.08924476     0.75270696 1.5234475   1.0933482    2.122738
+    -0.74241114     0.38446139 0.8361269   0.4759649    1.468823
+
+INTERACTION MODEL: STUDY-CLUSTERED CR2 INFERENCE
+                   term  beta_logit    SE_CR2      t_CR2 df_Satterthwaite
+                intrcpt -0.38395383 0.2596079 -1.4789762        22.565820
+            risk_binary  0.08163989 0.3580590  0.2280068         3.265195
+             gen_binary  0.42097586 0.1269156  3.3169756         6.459268
+ risk_binary:gen_binary -0.17897488 0.3227367 -0.5545538        10.275753
+      p_CR2 CI_lower_logit CI_upper_logit        OR OR_CI_lower OR_CI_upper
+ 0.15297159     -0.9215659      0.1536583 0.6811629   0.3978955    1.166092
+ 0.83318363     -1.0072545      1.1705343 1.0850650   0.3652203    3.223715
+ 0.01441154      0.1156994      0.7262523 1.5234475   1.1226583    2.067318
+ 0.59106474     -0.8954699      0.5375202 0.8361269   0.4084156    1.711757
+
+CR2 test of the risk-by-generation interaction:
+ test Fstat df_num df_denom p_val sig
+  HTZ 0.308      1     10.3 0.591    
+
+Residual variance components:
+[1] 1.3138329 0.3626367
+
+ML MODEL COMPARISON: MAIN EFFECTS VS INTERACTION
+
+        df      AIC      BIC     AICc    logLik    LRT   pval         QE 
+Full     6 508.4878 528.0328 508.9418 -248.2439               51238.9834 
+Reduced  5 506.9018 523.1893 507.2244 -248.4509 0.4140 0.5199 51637.1098 
+
+
+MEDIUM-RISK ASSIGNMENT SENSITIVITY ANALYSES: CR2
+        term   beta_logit    SE_CR2       t_CR2 df_Satterthwaite      p_CR2
+     intrcpt -0.400472567 0.2383867 -1.67992840        25.395233 0.10523378
+ risk_binary  0.018899647 0.2362843  0.07998689         3.565737 0.94053172
+  gen_binary  0.370539993 0.1275332  2.90543931        11.080898 0.01420634
+     intrcpt -0.388479428 0.2390917 -1.62481373        24.284554 0.11711205
+ risk_binary -0.006543311 0.2235333 -0.02927220         3.576769 0.97820657
+  gen_binary  0.369611282 0.1276794  2.89483947        11.050683 0.01451628
+ CI_lower_logit CI_upper_logit        OR OR_CI_lower OR_CI_upper
+    -0.89105199     0.09010685 0.6700034   0.4102240    1.094291
+    -0.66987424     0.70767354 1.0190794   0.5117729    2.029265
+     0.09009112     0.65098887 1.4485166   1.0942740    1.917436
+    -0.88163458     0.10467572 0.6780872   0.4141055    1.110350
+    -0.65723457     0.64414795 0.9934780   0.5182826    1.904364
+     0.08874805     0.65047451 1.4471720   1.0928053    1.916450
+ medium_assignment N_effects N_studies
+         High risk       193        40
+         High risk       193        40
+         High risk       193        40
+          Low risk       193        40
+          Low risk       193        40
+          Low risk       193        40
+
+FULL MODEL SUMMARIES
+
+MAIN-EFFECTS MODEL
+
+Multivariate Meta-Analysis Model (k = 192; method: REML)
+
+   logLik   Deviance        AIC        BIC       AICc   
+-244.5012   489.0024   499.0024   515.2111   499.3302   
+
+Variance Components:
+
+            estim    sqrt  nlvls  fixed           factor 
+sigma^2.1  1.3382  1.1568     39     no            Study 
+sigma^2.2  0.3600  0.6000    192     no  Study/effect_id 
+
+Test for Residual Heterogeneity:
+QE(df = 189) = 51637.1098, p-val < .0001
+
+Test of Moderators (coefficients 2:3):
+F(df1 = 2, df2 = 189) = 3.3268, p-val = 0.0380
+
+Model Results:
+
+             estimate      se     tval   df    pval    ci.lb   ci.ub    
+intrcpt       -0.3682  0.2289  -1.6084   36  0.1165  -0.8326  0.0961    
+risk_binary    0.0054  0.2013   0.0268  189  0.9787  -0.3917  0.4025    
+gen_binary     0.3653  0.1419   2.5753  189  0.0108   0.0855  0.6451  * 
+
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+INTERACTION MODEL
+
+Multivariate Meta-Analysis Model (k = 192; method: REML)
+
+   logLik   Deviance        AIC        BIC       AICc   
+-243.4880   486.9761   498.9761   518.3947   499.4402   
+
+Variance Components:
+
+            estim    sqrt  nlvls  fixed           factor 
+sigma^2.1  1.3138  1.1462     39     no            Study 
+sigma^2.2  0.3626  0.6022    192     no  Study/effect_id 
+
+Test for Residual Heterogeneity:
+QE(df = 188) = 51238.9834, p-val < .0001
+
+Test of Moderators (coefficients 2:4):
+F(df1 = 3, df2 = 188) = 2.3295, p-val = 0.0758
+
+Model Results:
+
+                        estimate      se     tval   df    pval    ci.lb   ci.ub 
+intrcpt                  -0.3840  0.2287  -1.6787   35  0.1021  -0.8483  0.0804 
+risk_binary               0.0816  0.2325   0.3511  188  0.7259  -0.3770  0.5403 
+gen_binary                0.4210  0.1682   2.5034  188  0.0132   0.0892  0.7527 
+risk_binary:gen_binary   -0.1790  0.2856  -0.6266  188  0.5317  -0.7424  0.3845 
+                          
+intrcpt                   
+risk_binary               
+gen_binary              * 
+risk_binary:gen_binary    
+
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+

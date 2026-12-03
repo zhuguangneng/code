@@ -1,0 +1,158 @@
+SENSITIVITY ANALYSIS FOR ASSUMED WITHIN-STUDY CORRELATIONS
+==========================================================
+
+Assumed rho values: 0, 0.25, 0.5, 0.75 
+Sampling covariance within each study:
+  Cov(y_i, y_j) = rho * sqrt(vi_i * vi_j)
+Between-study sampling covariance = 0
+Inference = CR2 clustered by Study with Satterthwaite df
+
+               analysis  rho             estimate prediction_interval     t_CR2
+                Experts 0.00  0.276 (0.123–0.623)         0.059–1.293 -4.050494
+                Experts 0.25  0.292 (0.132–0.646)         0.070–1.221 -4.018013
+                Experts 0.50  0.303 (0.136–0.678)         0.074–1.251 -3.890741
+                Experts 0.75  0.313 (0.137–0.713)         0.071–1.373 -3.725747
+            Non-experts 0.00  2.167 (0.968–4.855)         0.952–4.934  4.401288
+            Non-experts 0.25  2.290 (1.241–4.223)         1.214–4.319  8.335891
+            Non-experts 0.50  2.282 (1.233–4.221)         1.166–4.467  8.159961
+            Non-experts 0.75  2.276 (1.228–4.216)         1.110–4.666  8.031204
+ Non-experts vs Experts 0.00 7.384 (2.705–20.158)      Not applicable  5.316936
+ Non-experts vs Experts 0.25 7.185 (2.736–18.870)      Not applicable  5.407766
+ Non-experts vs Experts 0.50 7.052 (2.724–18.258)      Not applicable  5.411503
+ Non-experts vs Experts 0.75 6.877 (2.640–17.915)      Not applicable  5.297258
+                Overall 0.00  0.513 (0.204–1.287)         0.042–6.244 -1.654842
+                Overall 0.25  0.539 (0.219–1.329)         0.048–6.024 -1.565569
+                Overall 0.50  0.567 (0.233–1.381)         0.054–5.962 -1.460418
+                Overall 0.75  0.600 (0.248–1.452)         0.059–6.110 -1.326004
+ df_Satterthwaite p_formatted
+         5.067448      0.0096
+         4.842463      0.0108
+         4.686321      0.0131
+         4.578540      0.0160
+         1.875518      0.0538
+         1.475140      0.0323
+         1.487991      0.0326
+         1.498942      0.0328
+         4.441725      0.0045
+         4.556373      0.0039
+         4.620165      0.0037
+         4.647347      0.0040
+         8.541929      0.1342
+         8.436254      0.1541
+         8.331483      0.1808
+         8.235437      0.2204
+
+Detailed numeric results
+------------------------
+  rho               analysis       beta     SE_CR2     t_CR2 df_Satterthwaite
+ 0.00                Experts -1.2855529 0.31738175 -4.050494         5.067448
+ 0.25                Experts -1.2324351 0.30672747 -4.018013         4.842463
+ 0.50                Experts -1.1930273 0.30663242 -3.890741         4.686321
+ 0.75                Experts -1.1624134 0.31199477 -3.725747         4.578540
+ 0.00            Non-experts  0.7735302 0.17575086  4.401288         1.875518
+ 0.25            Non-experts  0.8283371 0.09936995  8.335891         1.475140
+ 0.50            Non-experts  0.8249738 0.10110021  8.159961         1.487991
+ 0.75            Non-experts  0.8222445 0.10238123  8.031204         1.498942
+ 0.00 Non-experts vs Experts  1.9992976 0.37602437  5.316936         4.441725
+ 0.25 Non-experts vs Experts  1.9720380 0.36466775  5.407766         4.556373
+ 0.50 Non-experts vs Experts  1.9533213 0.36095723  5.411503         4.620165
+ 0.75 Non-experts vs Experts  1.9281782 0.36399550  5.297258         4.647347
+ 0.00                Overall -0.6677874 0.40353547 -1.654842         8.541929
+ 0.25                Overall -0.6180357 0.39476758 -1.565569         8.436254
+ 0.50                Overall -0.5679539 0.38889813 -1.460418         8.331483
+ 0.75                Overall -0.5108386 0.38524673 -1.326004         8.235437
+       p_CR2        OR CI_lower_CR2 CI_upper_CR2   PI_lower PI_upper tau2_total
+ 0.009552547 0.2764977    0.1226828    0.6231597 0.05910738 1.293425 0.51720638
+ 0.010823692 0.2915817    0.1315089    0.6464955 0.06963468 1.220942 0.43838295
+ 0.013055715 0.3033017    0.1356893    0.6779598 0.07355334 1.250683 0.42704690
+ 0.015986064 0.3127305    0.1370864    0.7134212 0.07125299 1.372579 0.47030920
+ 0.053789946 2.1674042    0.9676759    4.8545600 0.95214417 4.933749 0.14217725
+ 0.032297932 2.2895083    1.2412817    4.2229322 1.21375452 4.318706 0.09101233
+ 0.032611686 2.2818209    1.2333879    4.2214672 1.16566794 4.466715 0.09950614
+ 0.032786488 2.2756018    1.2283136    4.2158319 1.10975277 4.666232 0.11190956
+ 0.004462983 7.3838675    2.7046860   20.1581620         NA       NA 0.38515905
+ 0.003870876 7.1853054    2.7360113   18.8700291         NA       NA 0.33162703
+ 0.003703014 7.0520709    2.7238080   18.2581532         NA       NA 0.31096443
+ 0.003970591 6.8769704    2.6398801   17.9147234         NA       NA 0.32438326
+ 0.134151051 0.5128421    0.2043002    1.2873557 0.04212200 6.243933 1.46316460
+ 0.154134509 0.5390021    0.2186589    1.3286596 0.04822765 6.023998 1.36089451
+ 0.180832521 0.5666837    0.2325659    1.3808149 0.05386400 5.961875 1.29076221
+ 0.220435244 0.5999922    0.2478782    1.4522885 0.05891906 6.109919 1.25408390
+ n_study_clusters n_comparisons
+                7            24
+                7            24
+                7            24
+                7            24
+                3            14
+                3            14
+                3            14
+                3            14
+               10            38
+               10            38
+               10            38
+               10            38
+               10            38
+               10            38
+               10            38
+               10            38
+
+Model diagnostics
+-----------------
+  rho               analysis   tau2_study tau2_within_study     logLik
+ 0.00                Experts 5.172064e-01      1.587736e-10 -21.157427
+ 0.25                Experts 4.319198e-01      6.463169e-03 -21.106185
+ 0.50                Experts 3.870477e-01      3.999920e-02 -21.703885
+ 0.75                Experts 3.558924e-01      1.144168e-01 -23.055553
+ 0.00            Non-experts 6.476349e-02      7.741376e-02  -6.669973
+ 0.25            Non-experts 4.896710e-08      9.101228e-02  -6.540006
+ 0.50            Non-experts 2.310264e-10      9.950614e-02  -6.397847
+ 0.75            Non-experts 1.462536e-10      1.119096e-01  -6.363100
+ 0.00 Non-experts vs Experts 3.367878e-01      4.837129e-02 -29.360013
+ 0.25 Non-experts vs Experts 2.704843e-01      6.114273e-02 -28.975749
+ 0.50 Non-experts vs Experts 2.313742e-01      7.959025e-02 -29.102172
+ 0.75 Non-experts vs Experts 2.082112e-01      1.161721e-01 -30.121097
+ 0.00                Overall 1.415528e+00      4.763645e-02 -35.848904
+ 0.25                Overall 1.300966e+00      5.992802e-02 -35.569488
+ 0.50                Overall 1.213647e+00      7.711569e-02 -35.639146
+ 0.75                Overall 1.145494e+00      1.085901e-01 -36.407824
+
+Interpretation rule
+-------------------
+For Overall, Experts, and Non-experts: OR > 1 favors LLMs.
+For Non-experts vs Experts: OR is the ratio of subgroup ORs.
+This analysis assesses robustness to assumed correlations;
+it does not estimate the true case-level correlations.
+
+Session information
+-------------------
+R version 4.4.2 (2024-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 10 x64 (build 19045)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=C                            
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8
+[3] LC_MONETARY=C                           
+[4] LC_NUMERIC=C                            
+[5] LC_TIME=C                               
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] clubSandwich_0.6.2  metafor_4.8-0       numDeriv_2016.8-1.1
+[4] metadat_1.4-0       Matrix_1.7-1        dplyr_1.2.1        
+
+loaded via a namespace (and not attached):
+ [1] digest_0.6.39    R6_2.6.1         tidyselect_1.2.1 lattice_0.22-6  
+ [5] magrittr_2.0.3   zoo_1.8-15       glue_1.8.0       tibble_3.2.1    
+ [9] pkgconfig_2.0.3  generics_0.1.3   lifecycle_1.0.5  mathjaxr_2.0-0  
+[13] cli_3.6.3        sandwich_3.1-1   grid_4.4.2       vctrs_0.7.1     
+[17] withr_3.0.2      compiler_4.4.2   tools_4.4.2      nlme_3.1-166    
+[21] pillar_1.10.1    rlang_1.1.7     

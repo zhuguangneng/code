@@ -1,0 +1,3 @@
+"contrast","effect_measure","inference","n_articles","n_analytic_clusters","n_comparisons","OR","CI_lower","CI_upper","statistic","df","p","conventional_QM","conventional_QM_df","conventional_QM_p","beta","SE"
+"High risk vs Low risk","Ratio of ORs","Conventional three-level meta-regression",9,10,38,1.30288560828403,0.879354163633177,1.93040640333145,1.31901684222362,NA,0.187163481924492,1.73980543006956,1,0.187163481924492,0.264581503255875,0.200589935462719
+"High risk vs Low risk","Ratio of ORs","CR2 study-clustered, Satterthwaite df",9,10,38,1.30288560828403,0.491395963632355,3.45446652781966,2.74702326361136,1.10793941477732,0.202212752315387,1.73980543006956,1,0.187163481924492,0.264581503255875,0.096315712633625

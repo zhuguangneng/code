@@ -1,0 +1,132 @@
+LLM VS CLINICIANS: RISK SUBGROUP AND LEAVE-ONE-OUT ANALYSES
+================================================================
+
+Input file: C:/Users/xc/OneDrive/桌面/科研/数字医学Meta分析/写作/meta分析/轨道C/比较.xlsx 
+Top-1 comparison pairs: 38 
+Articles: 9 
+Analytic study clusters: 10 
+Primary inference: CR2 clustered by analytic Study with Satterthwaite df
+OR > 1 favors LLMs; OR < 1 favors clinicians.
+
+DATA-CONTAMINATION-RISK SUBGROUP RESULTS
+----------------------------------------
+ risk_group                             inference n_articles
+   Low risk        Conventional three-level model          6
+   Low risk CR2 study-clustered, Satterthwaite df          6
+  High risk        Conventional three-level model          4
+  High risk CR2 study-clustered, Satterthwaite df          4
+ n_analytic_clusters n_comparisons        OR  CI_lower CI_upper  statistic
+                   6            21 0.4618309 0.1930101 1.105060 -1.7355406
+                   6            21 0.4618309 0.1410613 1.512022 -1.7271165
+                   5            17 0.7626396 0.1878807 3.095683 -0.3790857
+                   5            17 0.7626396 0.1053419 5.521254 -0.3817073
+       df         p         Q Q_df          Q_p I2_total_percent   PI_lower
+       NA 0.0826451 353.56137   20 8.219195e-63         92.87569 0.05214296
+ 4.537556 0.1506752 353.56137   20 8.219195e-63         92.87569 0.05214296
+       NA 0.7046242  77.72601   16 4.263864e-10         96.83444 0.02642025
+ 3.956338 0.7222927  77.72601   16 4.263864e-10         96.83444 0.02642025
+  PI_upper tau2_study tau2_within_study tau2_total       beta        SE
+  4.090442   1.007892        0.03246721   1.040359 -0.7725565 0.4451388
+  4.090442   1.007892        0.03246721   1.040359 -0.7725565 0.4473100
+ 22.014141   2.360880        0.07171356   2.432593 -0.2709697 0.7147979
+ 22.014141   2.360880        0.07171356   2.432593 -0.2709697 0.7098885
+
+CORRECT ONE-DF RISK MODERATOR CONTRAST
+--------------------------------------
+              contrast effect_measure                                inference
+ High risk vs Low risk   Ratio of ORs Conventional three-level meta-regression
+ High risk vs Low risk   Ratio of ORs    CR2 study-clustered, Satterthwaite df
+ n_articles n_analytic_clusters n_comparisons       OR  CI_lower CI_upper
+          9                  10            38 1.302886 0.8793542 1.930406
+          9                  10            38 1.302886 0.4913960 3.454467
+ statistic       df         p conventional_QM conventional_QM_df
+  1.319017       NA 0.1871635        1.739805                  1
+  2.747023 1.107939 0.2022128        1.739805                  1
+ conventional_QM_p      beta         SE
+         0.1871635 0.2645815 0.20058994
+         0.1871635 0.2645815 0.09631571
+
+LEAVE-ONE-ANALYTIC-CLUSTER-OUT RESULTS
+--------------------------------------
+Complete dataset CR2 result:
+       beta        SE statistic       df         p        OR  CI_lower CI_upper
+ -0.6677874 0.4035355 -1.654842 8.541929 0.1341511 0.5128421 0.2043002 1.287356
+
+Sequential exclusions:
+ excluded_analytic_cluster n_analytic_clusters_remaining
+                 Tran 2025                             9
+          Pillai 2023_exp1                             9
+          Pillai 2023_exp2                             9
+                  Mao 2023                             9
+             Olshaker 2024                             9
+              Nakaura 2025                             9
+                  Qiu 2025                             9
+                   Ao 2025                             9
+               Laraña_2024                             9
+               Launes 2026                             9
+ n_comparisons_remaining        OR CR2_CI_lower CR2_CI_upper     CR2_t
+                      34 0.6102192    0.2345051     1.587887 -1.204761
+                      35 0.6324726    0.2621297     1.526045 -1.211731
+                      35 0.5378189    0.1901258     1.521357 -1.388590
+                      36 0.4987416    0.1719136     1.446908 -1.519856
+                      35 0.4536724    0.1619054     1.271228 -1.786307
+                      31 0.5571379    0.1979579     1.568024 -1.316189
+                      31 0.4260572    0.1649122     1.100735 -2.096967
+                      34 0.4215122    0.1675206     1.060601 -2.185823
+                      37 0.5431403    0.2071558     1.424056 -1.463629
+                      34 0.4820482    0.1670183     1.391288 -1.602175
+ Satterthwaite_df      CR2_p conventional_CI_lower conventional_CI_upper
+         7.507386 0.26489704             0.2726775             1.3655967
+         7.557383 0.26213652             0.3021818             1.3237780
+         7.587577 0.20435763             0.2237331             1.2928317
+         7.605993 0.16896706             0.2032952             1.2235562
+         7.575627 0.11396581             0.1906057             1.0798135
+         7.581900 0.22650631             0.2329871             1.3322739
+         7.503001 0.07155099             0.1918092             0.9463817
+         7.471848 0.06266613             0.1941680             0.9150456
+         7.896071 0.18193439             0.2394982             1.2317478
+         7.601151 0.14976089             0.1973944             1.1771892
+
+INTERPRETATION
+--------------
+Neither contamination-risk subgroup showed a significant LLM-clinician difference under CR2.
+The one-df contamination-risk moderator was not significant under conventional or CR2 inference.
+All leave-one-cluster-out CR2 confidence intervals included OR = 1.
+No single analytic study cluster changed the overall non-significant conclusion.
+
+SESSION INFORMATION
+-------------------
+R version 4.4.2 (2024-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 10 x64 (build 19045)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=C                            
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8
+[3] LC_MONETARY=C                           
+[4] LC_NUMERIC=C                            
+[5] LC_TIME=C                               
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] ggplot2_4.0.3       clubSandwich_0.6.2  metafor_4.8-0      
+[4] numDeriv_2016.8-1.1 metadat_1.4-0       Matrix_1.7-1       
+[7] tidyr_1.3.2         dplyr_1.2.1         readxl_1.4.5       
+
+loaded via a namespace (and not attached):
+ [1] gtable_0.3.6       compiler_4.4.2     tidyselect_1.2.1   textshaping_1.0.4 
+ [5] systemfonts_1.3.1  scales_1.4.0       lattice_0.22-6     R6_2.6.1          
+ [9] generics_0.1.3     tibble_3.2.1       pillar_1.10.1      RColorBrewer_1.1-3
+[13] rlang_1.1.7        mathjaxr_2.0-0     S7_0.2.1           cli_3.6.3         
+[17] withr_3.0.2        magrittr_2.0.3     digest_0.6.39      grid_4.4.2        
+[21] sandwich_3.1-1     lifecycle_1.0.5    nlme_3.1-166       vctrs_0.7.1       
+[25] glue_1.8.0         farver_2.1.2       cellranger_1.1.0   ragg_1.5.0        
+[29] zoo_1.8-15         purrr_1.2.1        tools_4.4.2        pkgconfig_2.0.3   

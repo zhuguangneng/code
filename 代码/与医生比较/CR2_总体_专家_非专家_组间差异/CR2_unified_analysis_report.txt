@@ -1,0 +1,224 @@
+UNIFIED CR2 ANALYSIS: LLMs VS CLINICIANS
+=========================================
+
+Input file: C:/Users/xc/OneDrive/桌面/科研/数字医学Meta分析/写作/meta分析/轨道C/比较.xlsx 
+Top-1 comparison pairs: 38 
+Overall analytic study clusters: 10 
+Expert comparisons: 24 in 7 analytic study clusters
+Non-expert comparisons: 14 in 3 study clusters
+
+OR definition: OR > 1 favors the LLM; OR < 1 favors clinicians.
+CR2 clustering variable: Study
+Small-sample test: Satterthwaite
+
+MAIN RESULTS
+------------
+# A tibble: 6 × 16
+  analysis    inference                               beta    SE statistic    df
+  <chr>       <chr>                                  <dbl> <dbl>     <dbl> <dbl>
+1 Overall     Conventional three-level model        -0.668 0.404     -1.65 NA   
+2 Overall     CR2 study-clustered, Satterthwaite df -0.668 0.404     -1.65  8.54
+3 Experts     Conventional three-level model        -1.29  0.320     -4.02 NA   
+4 Experts     CR2 study-clustered, Satterthwaite df -1.29  0.317     -4.05  5.07
+5 Non-experts Conventional three-level model         0.774 0.184      4.20 NA   
+6 Non-experts CR2 study-clustered, Satterthwaite df  0.774 0.176      4.40  1.88
+          p    OR CI_lower CI_upper PI_lower PI_upper tau2_study
+      <dbl> <dbl>    <dbl>    <dbl>    <dbl>    <dbl>      <dbl>
+1 0.0982    0.513    0.232    1.13    0.0421     6.24     1.42  
+2 0.134     0.513    0.204    1.29    0.0421     6.24     1.42  
+3 0.0000591 0.276    0.148    0.518   0.0591     1.29     0.517 
+4 0.00955   0.276    0.123    0.623   0.0591     1.29     0.517 
+5 0.0000270 2.17     1.51     3.11    0.952      4.93     0.0648
+6 0.0538    2.17     0.968    4.85    0.952      4.93     0.0648
+  tau2_within_study tau2_total PI_target                       
+              <dbl>      <dbl> <chr>                           
+1          4.76e- 2      1.46  Future comparison in a new study
+2          4.76e- 2      1.46  Future comparison in a new study
+3          1.59e-10      0.517 Future comparison in a new study
+4          1.59e-10      0.517 Future comparison in a new study
+5          7.74e- 2      0.142 Future comparison in a new study
+6          7.74e- 2      0.142 Future comparison in a new study
+
+EXPERT VS NON-EXPERT MODERATOR CONTRAST
+---------------------------------------
+Conventional moderator test: QM = 20.14816 , df = 1 , p = 7.16691e-06 
+
+# A tibble: 2 × 13
+  analysis               inference                              beta    SE
+  <chr>                  <chr>                                 <dbl> <dbl>
+1 Non-experts vs Experts Conventional three-level model         2.00 0.445
+2 Non-experts vs Experts CR2 study-clustered, Satterthwaite df  2.00 0.376
+  statistic    df          p    OR CI_lower CI_upper conventional_QM
+      <dbl> <dbl>      <dbl> <dbl>    <dbl>    <dbl>           <dbl>
+1      4.49 NA    0.00000717  7.38     3.08     17.7            20.1
+2      5.32  4.44 0.00446     7.38     2.70     20.2            20.1
+  conventional_QM_df conventional_QM_p
+               <dbl>             <dbl>
+1                  1        0.00000717
+2                  1        0.00000717
+
+FULL MODEL SUMMARIES
+====================
+
+OVERALL MODEL
+
+Multivariate Meta-Analysis Model (k = 38; method: REML)
+
+  logLik  Deviance       AIC       BIC      AICc   
+-35.8489   71.6978   77.6978   82.5306   78.4251   
+
+Variance Components:
+
+            estim    sqrt  nlvls  fixed               factor 
+sigma^2.1  1.4155  1.1898     10     no                Study 
+sigma^2.2  0.0476  0.2183     38     no  Study/comparison_id 
+
+Test for Heterogeneity:
+Q(df = 37) = 659.5665, p-val < .0001
+
+Model Results:
+
+estimate      se     zval    pval    ci.lb   ci.ub    
+ -0.6678  0.4038  -1.6538  0.0982  -1.4592  0.1236  . 
+
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+OVERALL CR2
+Alternative hypothesis: two-sided 
+   Coef. Estimate    SE Null value t-stat d.f. (Satt) p-val (Satt) Sig.
+ intrcpt   -0.668 0.404          0  -1.65        8.54        0.134     
+
+EXPERT MODEL
+
+Multivariate Meta-Analysis Model (k = 24; method: REML)
+
+  logLik  Deviance       AIC       BIC      AICc   
+-21.1574   42.3149   48.3149   51.7213   49.5780   
+
+Variance Components:
+
+            estim    sqrt  nlvls  fixed               factor 
+sigma^2.1  0.5172  0.7192      7     no                Study 
+sigma^2.2  0.0000  0.0000     24     no  Study/comparison_id 
+
+Test for Heterogeneity:
+Q(df = 23) = 62.2652, p-val < .0001
+
+Model Results:
+
+estimate      se     zval    pval    ci.lb    ci.ub      
+ -1.2856  0.3201  -4.0164  <.0001  -1.9129  -0.6582  *** 
+
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+EXPERT CR2
+Alternative hypothesis: two-sided 
+   Coef. Estimate    SE Null value t-stat d.f. (Satt) p-val (Satt) Sig.
+ intrcpt    -1.29 0.317          0  -4.05        5.07      0.00955   **
+
+NON-EXPERT MODEL
+
+Multivariate Meta-Analysis Model (k = 14; method: REML)
+
+  logLik  Deviance       AIC       BIC      AICc   
+ -6.6700   13.3399   19.3399   21.0348   22.0066   
+
+Variance Components:
+
+            estim    sqrt  nlvls  fixed               factor 
+sigma^2.1  0.0648  0.2545      3     no                Study 
+sigma^2.2  0.0774  0.2782     14     no  Study/comparison_id 
+
+Test for Heterogeneity:
+Q(df = 13) = 39.1543, p-val = 0.0002
+
+Model Results:
+
+estimate      se    zval    pval   ci.lb   ci.ub      
+  0.7735  0.1843  4.1976  <.0001  0.4123  1.1347  *** 
+
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+NON-EXPERT CR2
+Alternative hypothesis: two-sided 
+   Coef. Estimate    SE Null value t-stat d.f. (Satt) p-val (Satt) Sig.
+ intrcpt    0.774 0.176          0    4.4        1.88       0.0538    .
+
+MODERATOR MODEL
+
+Multivariate Meta-Analysis Model (k = 38; method: REML)
+
+  logLik  Deviance       AIC       BIC      AICc   
+-29.3600   58.7200   66.7200   73.0541   68.0103   
+
+Variance Components:
+
+            estim    sqrt  nlvls  fixed               factor 
+sigma^2.1  0.3368  0.5803     10     no                Study 
+sigma^2.2  0.0484  0.2199     38     no  Study/comparison_id 
+
+Test for Residual Heterogeneity:
+QE(df = 36) = 101.4195, p-val < .0001
+
+Test of Moderators (coefficient 2):
+QM(df = 1) = 20.1482, p-val < .0001
+
+Model Results:
+
+                     estimate      se     zval    pval    ci.lb    ci.ub      
+intrcpt               -1.2691  0.2730  -4.6491  <.0001  -1.8041  -0.7341  *** 
+subgroupNon-experts    1.9993  0.4454   4.4887  <.0001   1.1263   2.8723  *** 
+
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODERATOR CR2
+Alternative hypothesis: two-sided 
+               Coef. Estimate    SE Null value t-stat d.f. (Satt) p-val (Satt)
+             intrcpt    -1.27 0.309          0  -4.10        4.83      0.01002
+ subgroupNon-experts     2.00 0.376          0   5.32        4.44      0.00446
+ Sig.
+    *
+   **
+
+SESSION INFORMATION
+R version 4.4.2 (2024-10-31 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 10 x64 (build 19045)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=C                            
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8
+[3] LC_MONETARY=C                           
+[4] LC_NUMERIC=C                            
+[5] LC_TIME=C                               
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] magick_2.9.0        clubSandwich_0.6.2  metafor_4.8-0      
+[4] numDeriv_2016.8-1.1 metadat_1.4-0       Matrix_1.7-1       
+[7] tidyr_1.3.2         dplyr_1.2.1         readxl_1.4.5       
+
+loaded via a namespace (and not attached):
+ [1] vctrs_0.7.1      nlme_3.1-166     cli_3.6.3        rlang_1.1.7     
+ [5] purrr_1.2.1      generics_0.1.3   zoo_1.8-15       glue_1.8.0      
+ [9] grid_4.4.2       cellranger_1.1.0 tibble_3.2.1     lifecycle_1.0.5 
+[13] compiler_4.4.2   mathjaxr_2.0-0   sandwich_3.1-1   Rcpp_1.1.1      
+[17] pkgconfig_2.0.3  lattice_0.22-6   digest_0.6.39    R6_2.6.1        
+[21] utf8_1.2.4       tidyselect_1.2.1 pillar_1.10.1    magrittr_2.0.3  
+[25] withr_3.0.2      tools_4.4.2     

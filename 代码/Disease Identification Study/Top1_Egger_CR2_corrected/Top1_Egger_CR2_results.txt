@@ -1,0 +1,18 @@
+Top-1 cluster-aware funnel-asymmetry analysis
+===========================================
+
+Studies: 40 
+Effect sizes: 193 
+Model: three-level meta-regression, yi ~ SE
+Random effects: Study / model-configuration
+Inference: CR2, clustered by Study, Satterthwaite df
+
+                                                  Analysis Studies EffectSizes
+ Multilevel Egger meta-regression with study-clustered CR2      40         193
+ Coefficient  Estimate    SE_CR2     t_CR2 df_Satterthwaite      p_CR2
+    SE slope -3.264179 0.9278603 -3.517963         4.958292 0.01719238
+ CI_lower_CR2 CI_upper_CR2
+    -5.655367   -0.8729906
+
+Interpretation:
+The CR2 test detected a statistically significant association between effect size and standard error.

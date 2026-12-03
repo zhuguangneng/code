@@ -1,0 +1,193 @@
+"source_row","Study","Model","PromptConfig","Total","Events","AccType","RiskLevel","risk_binary","model_generation","gen_binary","effect_id","events_adj","total_adj","p_adj","yi","vi"
+269,"Abdullahi 2023","GPT-3.5","Approach 1",2,0,"Top-1 Accuracy","High risk",0,"Old",0,"Abdullahi 2023__1",0.5,3,0.166666666666667,-1.6094379124341,2.4
+270,"Abdullahi 2023","Bard","Approach 1",2,0,"Top-1 Accuracy","High risk",0,"Old",0,"Abdullahi 2023__2",0.5,3,0.166666666666667,-1.6094379124341,2.4
+271,"Abdullahi 2023","GPT-4","Approach 1",2,1,"Top-1 Accuracy","High risk",0,"Old",0,"Abdullahi 2023__3",1.5,3,0.5,0,1.33333333333333
+97,"Ao 2025","GPT-4o","Only reported prompt",152,70,"Top-1 Accuracy","High risk",0,"New",1,"Ao 2025__1",70.5,153,0.46078431372549,-0.157185583522413,0.0263056092843327
+98,"Ao 2025","Claude-3.5 sonnet","Only reported prompt",152,98,"Top-1 Accuracy","High risk",0,"New",1,"Ao 2025__2",98.5,153,0.643790849673203,0.591855846508845,0.0285009081171704
+99,"Ao 2025","Gemini Advanced","Only reported prompt",152,78,"Top-1 Accuracy","High risk",0,"Old",0,"Ao 2025__3",78.5,153,0.513071895424837,0.0522994994028486,0.026161672295131
+100,"Ao 2025","Llama 3.1 405b","Only reported prompt",152,56,"Top-1 Accuracy","High risk",0,"New",1,"Ao 2025__4",56.5,153,0.369281045751634,-0.535302370192545,0.0280618093447659
+301,"Arun 2026","ChatGPT 5.3","Only reported prompt",30,17,"Top-1 Accuracy","High risk",0,"New",1,"Arun 2026__1",17.5,31,0.564516129032258,0.259511195485085,0.131216931216931
+303,"Arun 2026","ChatGPT 5.3","Only reported prompt",29,9,"Top-1 Accuracy","High risk",0,"New",1,"Arun 2026__2",9.5,30,0.316666666666667,-0.769133087537867,0.154043645699615
+305,"Arun 2026","ChatGPT 5.3","Only reported prompt",25,5,"Top-1 Accuracy","High risk",0,"New",1,"Arun 2026__3",5.5,26,0.211538461538462,-1.31567679390594,0.23059866962306
+91,"Chen 2025","GPT-3.5","Only reported prompt",302,49,"Top-1 Accuracy","High risk",0,"Old",0,"Chen 2025__1",49.5,303,0.163366336633663,-1.63339115345659,0.0241467933775626
+92,"Chen 2025","GPT-4","Only reported prompt",302,59,"Top-1 Accuracy","High risk",0,"Old",0,"Chen 2025__2",59.5,303,0.196369636963696,-1.40914062997106,0.0209134988697738
+93,"Chen 2025","GPT-3.5","Only reported prompt",302,89,"Top-1 Accuracy","High risk",0,"Old",0,"Chen 2025__3",89.5,303,0.295379537953795,-0.86939820738787,0.0158570251069564
+94,"Chen 2025","GPT-4","Only reported prompt",302,114,"Top-1 Accuracy","High risk",0,"Old",0,"Chen 2025__4",114.5,303,0.377887788778878,-0.498523183893771,0.0140386642419469
+325,"Chen 2026","GPT-4o","Only reported prompt",22901,11386,"Top-1 Accuracy","High risk",0,"New",1,"Chen 2026__1",11386.5,22902,0.497183652082788,-0.0112655108111304,0.00017466277674771
+326,"Chen 2026","UltraMedical-70B","Only reported prompt",22901,9724,"Top-1 Accuracy","High risk",0,"Old",0,"Chen 2026__2",9724.5,22902,0.424613570867173,-0.303862355446202,0.000178719979019014
+327,"Chen 2026","Llama3.1:70b","Only reported prompt",22901,9541,"Top-1 Accuracy","High risk",0,"New",1,"Chen 2026__3",9541.5,22902,0.416623002357873,-0.336651886753065,0.000179652822332837
+328,"Chen 2026","Qwen2.5:72b","Only reported prompt",22901,8036,"Top-1 Accuracy","High risk",0,"New",1,"Chen 2026__4",8036.5,22902,0.350908217622915,-0.615049426915177,0.000191702130748215
+329,"Chen 2026","Medllama-7B","Only reported prompt",22901,2162,"Top-1 Accuracy","High risk",0,"Old",0,"Chen 2026__5",2162.5,22902,0.0944240677670072,-2.26077513468302,0.000510644915799025
+330,"Chen 2026","UltraMedical-8B","Only reported prompt",22901,5572,"Top-1 Accuracy","High risk",0,"Old",0,"Chen 2026__6",5572.5,22902,0.243319360754519,-1.13456646533116,0.000237157738748803
+331,"Chen 2026","Gemma2-9B","Only reported prompt",22901,5425,"Top-1 Accuracy","High risk",0,"Old",0,"Chen 2026__7",5425.5,22902,0.236900707361802,-1.16974706026784,0.000241534504713985
+332,"Chen 2026","Phi3-7B","Only reported prompt",22901,5045,"Top-1 Accuracy","High risk",0,"Old",0,"Chen 2026__8",5045.5,22902,0.220308270020086,-1.26387083067653,0.00025419842871751
+333,"Chen 2026","Llama3.1:8b","Only reported prompt",22901,5654,"Top-1 Accuracy","High risk",0,"New",1,"Chen 2026__9",5654.5,22902,0.246899834075627,-1.11521551710888,0.000234829713531102
+334,"Chen 2026","Qwen2.5:7b","Only reported prompt",22901,3559,"Top-1 Accuracy","High risk",0,"New",1,"Chen 2026__10",3559.5,22902,0.155423107152214,-1.69268466187968,0.000332637959213397
+195,"Chimirri 2025","GPT-4o","Only reported prompt",4917,919,"Top-1 Accuracy","High risk",0,"New",1,"Chimirri 2025__1",919.5,4918,0.186966246441643,-1.46984452572757,0.00133764136537607
+198,"Chimirri 2025","Meditron3-70B","Only reported prompt",4917,753,"Top-1 Accuracy","High risk",0,"Old",0,"Chimirri 2025__2",753.5,4918,0.153212688084587,-1.70962248130884,0.00156726487820116
+226,"Hewitt 2024","GPT-4o","Only reported prompt",30,4,"Top-1 Accuracy","Low risk",1,"New",1,"Hewitt 2024__1",4.5,31,0.145161290322581,-1.7730673362159,0.259958071278826
+227,"Hewitt 2024","Claude-3.5 sonnet","Only reported prompt",30,16,"Top-1 Accuracy","Low risk",1,"New",1,"Hewitt 2024__2",16.5,31,0.532258064516129,0.129211731480006,0.12957157784744
+277,"Hewitt 2024","Llama3-70b-groq","Only reported prompt",30,0,"Top-1 Accuracy","Low risk",1,"Old",0,"Hewitt 2024__3",0.5,31,0.0161290322580645,-4.11087386417331,2.0327868852459
+6,"Hu 2023","GPT-4","Only reported prompt",10,8,"Top-1 Accuracy","High risk",0,"Old",0,"Hu 2023__1",8.5,11,0.772727272727273,1.22377543162212,0.517647058823529
+244,"Joseph 2024","GPT-3.5","Only reported prompt",98,77,"Top-1 Accuracy","High risk",0,"Old",0,"Joseph 2024__1",77.5,99,0.782828282828283,1.28222500122568,0.0594148537134284
+95,"Kremer 2026","ChatGPT-5 Thinking","Only reported prompt",60,16,"Top-1 Accuracy","High risk",0,"New",1,"Kremer 2026__1",16.5,61,0.270491803278689,-0.99212880826566,0.0830779707184202
+37,"Laraña 2024","GPT-4","Only reported prompt",101,98,"Top-1 Accuracy","Low risk",1,"Old",0,"Laraña 2024__1",98.5,102,0.965686274509804,3.33729357968268,0.295866569978245
+293,"Launes 2026","Claude-3.5 Sonnet","Only reported prompt",25,10,"Top-1 Accuracy","Low risk",1,"New",1,"Launes 2026__1",10.5,26,0.403846153846154,-0.389464766761723,0.159754224270353
+294,"Launes 2026","GPT-4","Only reported prompt",25,5,"Top-1 Accuracy","Low risk",1,"Old",0,"Launes 2026__2",5.5,26,0.211538461538462,-1.31567679390594,0.23059866962306
+295,"Launes 2026","GPT-4o","Only reported prompt",25,9,"Top-1 Accuracy","Low risk",1,"New",1,"Launes 2026__3",9.5,26,0.365384615384615,-0.55206858230004,0.165869218500797
+296,"Launes 2026","OpenAI-o1","Only reported prompt",25,13,"Top-1 Accuracy","Low risk",1,"New",1,"Launes 2026__4",13.5,26,0.519230769230769,0.0769610411361286,0.154074074074074
+348,"Lei 2026","GPT-4o","Only reported prompt",170,84,"Top-1 Accuracy","Low risk",1,"New",1,"Lei 2026__1",84.5,171,0.494152046783626,-0.0233928795747053,0.0233950131682457
+112,"Liu 2025","OpenAI-o3-mini","Only reported prompt",30,11,"Top-1 Accuracy","Low risk",1,"New",1,"Liu 2025__1",11.5,31,0.370967741935484,-0.528067430200497,0.138238573021182
+113,"Liu 2025","OpenAI-o3-mini-high","Only reported prompt",30,11,"Top-1 Accuracy","Low risk",1,"New",1,"Liu 2025__2",11.5,31,0.370967741935484,-0.528067430200497,0.138238573021182
+114,"Liu 2025","OpenAI-o1","Only reported prompt",30,12,"Top-1 Accuracy","Low risk",1,"New",1,"Liu 2025__3",12.5,31,0.403225806451613,-0.392042087776024,0.134054054054054
+115,"Liu 2025","DeepSeek-R1","Only reported prompt",30,9,"Top-1 Accuracy","Low risk",1,"New",1,"Liu 2025__4",9.5,31,0.306451612903226,-0.816761136527122,0.151774785801714
+220,"Mao 2023","GPT-3.5","Only reported prompt",75,18,"Top-1 Accuracy","Low risk",1,"Old",0,"Mao 2023__1",18.5,76,0.243421052631579,-1.13401421571903,0.0714453584018801
+221,"Mao 2023","GPT-4","Only reported prompt",75,28,"Top-1 Accuracy","Low risk",1,"Old",0,"Mao 2023__2",28.5,76,0.375,-0.510825623765991,0.056140350877193
+245,"Nakaura 2025","GPT-4","Only reported prompt",137,90,"Top-1 Accuracy","Low risk",1,"Old",0,"Nakaura 2025__1",90.5,138,0.655797101449275,0.644620139665285,0.0321023553358534
+246,"Nakaura 2025","Claude-3-Opus","Only reported prompt",137,87,"Top-1 Accuracy","Low risk",1,"Old",0,"Nakaura 2025__2",87.5,138,0.634057971014493,0.549665457082255,0.0312305516265912
+247,"Nakaura 2025","Claude-3-sonnet","Only reported prompt",137,81,"Top-1 Accuracy","Low risk",1,"Old",0,"Nakaura 2025__3",81.5,138,0.590579710144927,0.366362382094422,0.0299690536945545
+248,"Nakaura 2025","GPT-3.5","Only reported prompt",137,76,"Top-1 Accuracy","Low risk",1,"Old",0,"Nakaura 2025__4",76.5,138,0.554347826086957,0.218253566020018,0.0293320580264626
+249,"Nakaura 2025","Llama2:70b","Only reported prompt",137,84,"Top-1 Accuracy","Low risk",1,"Old",0,"Nakaura 2025__5",84.5,138,0.61231884057971,0.457069880461167,0.0305259083116739
+250,"Nakaura 2025","Gemini-1.0-Pro","Only reported prompt",137,67,"Top-1 Accuracy","Low risk",1,"Old",0,"Nakaura 2025__6",67.5,138,0.489130434782609,-0.0434851119397389,0.0289992119779354
+251,"Nakaura 2025","Qwen1.5-72B","Only reported prompt",137,79,"Top-1 Accuracy","Low risk",1,"Old",0,"Nakaura 2025__7",79.5,138,0.576086956521739,0.306730267422475,0.0296726334462184
+116,"Olmo 2025","GPT-4","Only reported prompt",200,133,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__1",133.5,201,0.664179104477612,0.68197387996182,0.0223054515189347
+117,"Olmo 2025","GPT-4 Turbo 1106","Only reported prompt",200,137,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__2",137.5,201,0.68407960199005,0.77258401120798,0.0230207587687903
+118,"Olmo 2025","GPT-4 Turbo 0409","Only reported prompt",200,134,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__3",134.5,201,0.669154228855721,0.704362251380085,0.0224725382228806
+119,"Olmo 2025","Claude-3-opus","Only reported prompt",200,145,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__4",145.5,201,0.723880597014925,0.963793065859158,0.024890870251695
+120,"Olmo 2025","Claude-3-sonnet","Only reported prompt",200,131,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__5",131.5,201,0.654228855721393,0.637680099047073,0.0219930519462757
+121,"Olmo 2025","Gemini-1.5-Pro","Only reported prompt",200,140,"Top-1 Accuracy","High risk",0,"New",1,"Olmo 2025__6",140.5,201,0.699004975124378,0.842564123737005,0.0236463633422546
+122,"Olmo 2025","Llama 2","Only reported prompt",200,61,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__7",61.5,201,0.305970149253731,-0.819027426448948,0.023428621382988
+123,"Olmo 2025","Llama 3 8b","Only reported prompt",200,96,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__8",96.5,201,0.480099502487562,-0.0796440630599255,0.0199320722909488
+124,"Olmo 2025","Llama 3 70b","Only reported prompt",200,128,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__9",128.5,201,0.639303482587065,0.572342342474646,0.021575204615591
+125,"Olmo 2025","Mistral 7B","Only reported prompt",200,94,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__10",94.5,201,0.470149253731343,-0.119545150649783,0.0199716819435129
+126,"Olmo 2025","Mixtral8x7B","Only reported prompt",200,113,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__11",113.5,201,0.564676616915423,0.260164043557889,0.0202391441157961
+127,"Olmo 2025","Mixtral8x22B","Only reported prompt",200,135,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__12",135.5,201,0.674129353233831,0.726921497678549,0.0226472493732571
+128,"Olmo 2025","Cohere Command R+","Only reported prompt",200,108,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__13",108.5,201,0.539800995024876,0.159541528462135,0.020027400672562
+142,"Olmo 2025","GPT-4","Only reported prompt",200,101,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__14",101.5,201,0.504975124378109,0.0199011543172948,0.0199024680050499
+143,"Olmo 2025","GPT-4 Turbo 1106","Only reported prompt",200,103,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__15",103.5,201,0.514925373134328,0.0597192347016225,0.0199182460052025
+144,"Olmo 2025","GPT-4 Turbo 0409","Only reported prompt",200,108,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__16",108.5,201,0.539800995024876,0.159541528462135,0.020027400672562
+145,"Olmo 2025","Claude-3-opus","Only reported prompt",200,110,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__17",110.5,201,0.549751243781095,0.199665670251927,0.0200994975125622
+146,"Olmo 2025","Claude-3-sonnet","Only reported prompt",200,100,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__18",100.5,201,0.5,0,0.0199004975124378
+147,"Olmo 2025","Gemini-1.5-Pro","Only reported prompt",200,85,"Top-1 Accuracy","High risk",0,"New",1,"Olmo 2025__19",85.5,201,0.425373134328358,-0.300754154019134,0.0203539150907572
+148,"Olmo 2025","Llama 2","Only reported prompt",200,51,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__20",51.5,201,0.256218905472637,-1.06571458516105,0.0261064389388577
+149,"Olmo 2025","Llama 3 8b","Only reported prompt",200,86,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__21",86.5,201,0.430348258706468,-0.280430409056461,0.020294318095767
+150,"Olmo 2025","Llama 3 70b","Only reported prompt",200,107,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__22",107.5,201,0.534825870646766,0.139529411273076,0.0199975127471708
+151,"Olmo 2025","Mistral 7B","Only reported prompt",200,49,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__23",49.5,201,0.246268656716418,-1.11861295537478,0.0268026802680268
+152,"Olmo 2025","Mixtral8x7B","Only reported prompt",200,64,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__24",64.5,201,0.32089552238806,-0.749659390823288,0.0228298832949996
+153,"Olmo 2025","Mixtral8x22B","Only reported prompt",200,79,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__25",79.5,201,0.395522388059701,-0.424157241120317,0.0208090690270984
+154,"Olmo 2025","Cohere Command R+","Only reported prompt",200,59,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__26",59.5,201,0.296019900497512,-0.866323404531708,0.0238738604982629
+168,"Olmo 2025","GPT-4","Only reported prompt",75,33,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__27",33.5,76,0.440789473684211,-0.23795863709935,0.0533801580333626
+169,"Olmo 2025","GPT-4 Turbo 1106","Only reported prompt",75,45,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__28",45.5,76,0.598684210526316,0.399985642343539,0.0547649072239236
+170,"Olmo 2025","GPT-4 Turbo 0409","Only reported prompt",75,35,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__29",35.5,76,0.467105263157895,-0.131769277631123,0.0528603721091984
+171,"Olmo 2025","Claude-3-opus","Only reported prompt",75,39,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__30",39.5,76,0.519736842105263,0.0789884113186305,0.0527137159701751
+172,"Olmo 2025","Claude-3-sonnet","Only reported prompt",75,25,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__31",25.5,76,0.335526315789474,-0.683294884116934,0.0590176664725296
+173,"Olmo 2025","Gemini-1.5-Pro","Only reported prompt",75,35,"Top-1 Accuracy","High risk",0,"New",1,"Olmo 2025__32",35.5,76,0.467105263157895,-0.131769277631123,0.0528603721091984
+174,"Olmo 2025","Llama 2","Only reported prompt",75,14,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__33",14.5,76,0.190789473684211,-1.44488852538594,0.0852256798430053
+175,"Olmo 2025","Llama 3 8b","Only reported prompt",75,25,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__34",25.5,76,0.335526315789474,-0.683294884116934,0.0590176664725296
+176,"Olmo 2025","Llama 3 70b","Only reported prompt",75,33,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__35",33.5,76,0.440789473684211,-0.23795863709935,0.0533801580333626
+177,"Olmo 2025","Mistral 7B","Only reported prompt",75,23,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__36",23.5,76,0.309210526315789,-0.803812748447465,0.0616008105369808
+178,"Olmo 2025","Mixtral8x7B","Only reported prompt",75,23,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__37",23.5,76,0.309210526315789,-0.803812748447465,0.0616008105369808
+179,"Olmo 2025","Mixtral8x22B","Only reported prompt",75,29,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__38",29.5,76,0.388157894736842,-0.455062049247537,0.0554036814288318
+180,"Olmo 2025","Cohere Command R+","Only reported prompt",75,32,"Top-1 Accuracy","High risk",0,"Old",0,"Olmo 2025__39",32.5,76,0.427631578947368,-0.291520848758947,0.0537577365163572
+228,"Olshaker 2024","GPT-3.5","Only reported prompt",60,15,"Top-1 Accuracy","High risk",0,"Old",0,"Olshaker 2024__1",15.5,61,0.254098360655738,-1.0768723020317,0.08649415101028
+229,"Olshaker 2024","GPT-4","Only reported prompt",60,24,"Top-1 Accuracy","High risk",0,"Old",0,"Olshaker 2024__2",24.5,61,0.401639344262295,-0.398639143037764,0.0682135868045848
+230,"Olshaker 2024","Gemini Pro","Only reported prompt",60,16,"Top-1 Accuracy","High risk",0,"Old",0,"Olshaker 2024__3",16.5,61,0.270491803278689,-0.99212880826566,0.0830779707184202
+55,"Ono 2024","GPT-4V","Only reported prompt",30,12,"Top-1 Accuracy","Low risk",1,"Old",0,"Ono 2024__1",12.5,31,0.403225806451613,-0.392042087776024,0.134054054054054
+231,"Peretsr 2025","GPT-4o","Only reported prompt",3562,2927,"Top-1 Accuracy","High risk",0,"New",1,"Peretsr 2025__1",2927.5,3563,0.821639068200954,1.52749200484236,0.00191515250873288
+232,"Peretsr 2025","Llama3-70b Instruct","Only reported prompt",3562,2821,"Top-1 Accuracy","High risk",0,"Old",0,"Peretsr 2025__2",2821.5,3563,0.791888857704182,1.33634877583121,0.00170303907394442
+233,"Peretsr 2025","Llama3.1:70b","Only reported prompt",3562,2798,"Top-1 Accuracy","High risk",0,"New",1,"Peretsr 2025__3",2798.5,3563,0.785433623351109,1.2976168129623,0.00166537875973686
+234,"Peretsr 2025","Llama3.1-8b Instruct","Only reported prompt",3562,2636,"Top-1 Accuracy","High risk",0,"New",1,"Peretsr 2025__4",2636.5,3563,0.739966320516419,1.04579351324511,0.00145862154123651
+235,"Peretsr 2025","Llama3-8b Instruct","Only reported prompt",3562,2328,"Top-1 Accuracy","High risk",0,"Old",0,"Peretsr 2025__5",2328.5,3563,0.653522312657873,0.634558253637197,0.00123950557886224
+236,"Peretsr 2025","Meditron-70B","Only reported prompt",3562,2588,"Top-1 Accuracy","High risk",0,"Old",0,"Peretsr 2025__6",2588.5,3563,0.726494527083918,0.97690931739434,0.0014124913912059
+237,"Peretsr 2025","MedLM-Large","Only reported prompt",3562,2773,"Top-1 Accuracy","High risk",0,"Old",0,"Peretsr 2025__7",2773.5,3563,0.778417064271681,1.25646550579959,0.00162717970094465
+238,"Peretsr 2025","Llama3 OpenBioLLM 70b","Only reported prompt",3562,2662,"Top-1 Accuracy","High risk",0,"Old",0,"Peretsr 2025__8",2662.5,3563,0.747263541959023,1.08407064540167,0.0014860810243657
+239,"Peretsr 2025","Meditron-7B","Only reported prompt",3562,2519,"Top-1 Accuracy","High risk",0,"Old",0,"Peretsr 2025__9",2519.5,3563,0.707128824024698,0.881480021603397,0.00135521751611983
+240,"Peretsr 2025","BioMistral","Only reported prompt",3562,2541,"Top-1 Accuracy","High risk",0,"Old",0,"Peretsr 2025__10",2541.5,3563,0.713303396014594,0.911482322629281,0.0013724209449617
+241,"Peretsr 2025","BioMedGPT","Only reported prompt",3562,2580,"Top-1 Accuracy","High risk",0,"Old",0,"Peretsr 2025__11",2580.5,3563,0.724249228178501,0.965638113845365,0.00140533350293575
+242,"Peretsr 2025","Llama3 OpenBioLLM 8b","Only reported prompt",3562,2530,"Top-1 Accuracy","High risk",0,"Old",0,"Peretsr 2025__12",2530.5,3563,0.710216110019646,0.896433865818945,0.00136370182083664
+243,"Peretsr 2025","Meerkat","Only reported prompt",3562,2289,"Top-1 Accuracy","High risk",0,"Old",0,"Peretsr 2025__13",2289.5,3563,0.642576480493966,0.586564437677638,0.00122201412312898
+211,"Pillai 2023","GPT-4","Only reported prompt",20,10,"Top-1 Accuracy","High risk",0,"Old",0,"Pillai 2023__1",10.5,21,0.5,0,0.19047619047619
+212,"Pillai 2023","GPT-3.5","Only reported prompt",20,6,"Top-1 Accuracy","High risk",0,"Old",0,"Pillai 2023__2",6.5,21,0.30952380952381,-0.802346472524937,0.222811671087533
+213,"Pillai 2023","Llama 2","Only reported prompt",20,1,"Top-1 Accuracy","High risk",0,"Old",0,"Pillai 2023__3",1.5,21,0.0714285714285714,-2.56494935746154,0.717948717948718
+272,"Pillai 2023","GPT-4","Only reported prompt",20,0,"Top-1 Accuracy","High risk",0,"Old",0,"Pillai 2023__4",0.5,21,0.0238095238095238,-3.71357206670431,2.04878048780488
+273,"Pillai 2023","GPT-3.5","Only reported prompt",20,0,"Top-1 Accuracy","High risk",0,"Old",0,"Pillai 2023__5",0.5,21,0.0238095238095238,-3.71357206670431,2.04878048780488
+274,"Pillai 2023","Llama 2","Only reported prompt",20,0,"Top-1 Accuracy","High risk",0,"Old",0,"Pillai 2023__6",0.5,21,0.0238095238095238,-3.71357206670431,2.04878048780488
+18,"Qiu 2025","OpenAI-o3-mini","Only reported prompt",491,420,"Top-1 Accuracy","High risk",0,"New",1,"Qiu 2025__1",420.5,492,0.854674796747967,1.77174702971304,0.0163641352701995
+19,"Qiu 2025","Gemini-2.0-FT","Only reported prompt",491,435,"Top-1 Accuracy","Low risk",1,"New",1,"Qiu 2025__2",435.5,492,0.885162601626016,2.04225415814016,0.0199953262956829
+20,"Qiu 2025","DeepSeek-R1","Only reported prompt",491,447,"Top-1 Accuracy","High risk",0,"New",1,"Qiu 2025__3",447.5,492,0.909552845528455,2.30818734854272,0.0247065469838679
+21,"Qiu 2025","Qwen-QwQ","Only reported prompt",491,423,"Top-1 Accuracy","High risk",0,"New",1,"Qiu 2025__4",423.5,492,0.860772357723577,1.82171976882393,0.0169598152345332
+22,"Qiu 2025","Baichuan-M1","Only reported prompt",491,434,"Top-1 Accuracy","High risk",0,"New",1,"Qiu 2025__5",434.5,492,0.883130081300813,2.02241099690214,0.0196928003202081
+23,"Qiu 2025","DiagnoseGPT","Only reported prompt",491,391,"Top-1 Accuracy","Low risk",1,"Old",0,"Qiu 2025__6",391.5,492,0.795731707317073,1.35982778793173,0.0125045271725663
+24,"Qiu 2025","MedGemma","Only reported prompt",491,424,"Top-1 Accuracy","Low risk",1,"Old",0,"Qiu 2025__7",424.5,492,0.86280487804878,1.83878440787292,0.0171705274178772
+85,"Rider 2025","Mistral-7B","Only reported prompt",25,11,"Top-1 Accuracy","Low risk",1,"Old",0,"Rider 2025__1",11.5,26,0.442307692307692,-0.231801614057324,0.15592203898051
+86,"Rider 2025","Mistral-Large","Only reported prompt",25,22,"Top-1 Accuracy","Low risk",1,"Old",0,"Rider 2025__2",22.5,26,0.865384615384615,1.86075234071501,0.33015873015873
+87,"Rider 2025","Mixtral-8x7B","Only reported prompt",25,13,"Top-1 Accuracy","Low risk",1,"Old",0,"Rider 2025__3",13.5,26,0.519230769230769,0.0769610411361286,0.154074074074074
+88,"Rider 2025","Llama3.1:8b","Only reported prompt",25,15,"Top-1 Accuracy","Low risk",1,"New",1,"Rider 2025__4",15.5,26,0.596153846153846,0.389464766761723,0.159754224270353
+89,"Rider 2025","Llama3.1:70b","Only reported prompt",25,23,"Top-1 Accuracy","Low risk",1,"New",1,"Rider 2025__5",23.5,26,0.903846153846154,2.24070968927596,0.442553191489362
+90,"Rider 2025","GPT-4o","Only reported prompt",25,24,"Top-1 Accuracy","Low risk",1,"New",1,"Rider 2025__6",24.5,26,0.942307692307692,2.79320800944252,0.707482993197279
+205,"SHYR 2025","GPT-4o","Only reported prompt",424,95,"Top-1 Accuracy","Low risk",1,"New",1,"SHYR 2025__1",95.5,425,0.224705882352941,-1.23845010645588,0.0135061055541873
+206,"SHYR 2025","Llama3.1:8b","Only reported prompt",424,49,"Top-1 Accuracy","Low risk",1,"New",1,"SHYR 2025__2",49.5,425,0.116470588235294,-2.02628580162954,0.0228651360475595
+82,"Sales 2025","GPT-4","Only reported prompt",35,34,"Top-1 Accuracy","Low risk",1,"Old",0,"Sales 2025__1",34.5,36,0.958333333333333,3.13549421592915,0.695652173913043
+83,"Sales 2025","Gemini-1.5-Pro","Only reported prompt",35,32,"Top-1 Accuracy","Low risk",1,"New",1,"Sales 2025__2",32.5,36,0.902777777777778,2.22847712084032,0.316483516483516
+84,"Sales 2025","Bing","Only reported prompt",35,32,"Top-1 Accuracy","Low risk",1,"Old",0,"Sales 2025__3",32.5,36,0.902777777777778,2.22847712084032,0.316483516483516
+268,"Shan 2025","GPT-3.5","Only reported prompt",68,55,"Top-1 Accuracy","Low risk",1,"Old",0,"Shan 2025__1",55.5,69,0.804347826086957,1.41369333530801,0.0920920920920921
+38,"Song 2025","GPT-3.5-turbo","Only reported prompt",200,117,"Top-1 Accuracy","High risk",0,"Old",0,"Song 2025__1",117.5,201,0.584577114427861,0.341591701727404,0.020486686202064
+39,"Song 2025","GPT-4 turbo","Only reported prompt",200,158,"Top-1 Accuracy","High risk",0,"Old",0,"Song 2025__2",158.5,201,0.788557213930348,1.31625051738696,0.0298385600296901
+40,"Song 2025","GPT-4o","Only reported prompt",200,159,"Top-1 Accuracy","High risk",0,"New",1,"Song 2025__3",159.5,201,0.793532338308458,1.34635049498825,0.0303659780186577
+41,"Song 2025","Claude-3-opus","Only reported prompt",200,156,"Top-1 Accuracy","High risk",0,"Old",0,"Song 2025__4",156.5,201,0.778606965174129,1.25756682080801,0.028861686470187
+42,"Song 2025","Claude-3-sonnet","Only reported prompt",200,118,"Top-1 Accuracy","High risk",0,"Old",0,"Song 2025__5",118.5,201,0.58955223880597,0.362114667234551,0.020560030686613
+43,"Song 2025","Claude-3-haiku","Only reported prompt",200,130,"Top-1 Accuracy","High risk",0,"Old",0,"Song 2025__6",130.5,201,0.649253731343284,0.615760516944525,0.0218472324121627
+44,"Song 2025","Gemini Pro","Only reported prompt",200,80,"Top-1 Accuracy","High risk",0,"Old",0,"Song 2025__7",80.5,201,0.400497512437811,-0.403392568506192,0.0207211154351692
+45,"Song 2025","Llama-70b","Only reported prompt",200,119,"Top-1 Accuracy","High risk",0,"Old",0,"Song 2025__8",119.5,201,0.59452736318408,0.382713351124748,0.0206381394871268
+46,"Song 2025","GPT-3.5-turbo","Only reported prompt",200,98,"Top-1 Accuracy","Low risk",1,"Old",0,"Song 2025__9",98.5,201,0.490049751243781,-0.0398062504004196,0.019908381824935
+47,"Song 2025","GPT-4 turbo","Only reported prompt",200,131,"Top-1 Accuracy","Low risk",1,"Old",0,"Song 2025__10",131.5,201,0.654228855721393,0.637680099047073,0.0219930519462757
+48,"Song 2025","GPT-4o","Only reported prompt",200,137,"Top-1 Accuracy","Low risk",1,"New",1,"Song 2025__11",137.5,201,0.68407960199005,0.77258401120798,0.0230207587687903
+49,"Song 2025","Claude-3-opus","Only reported prompt",200,134,"Top-1 Accuracy","Low risk",1,"Old",0,"Song 2025__12",134.5,201,0.669154228855721,0.704362251380085,0.0224725382228806
+50,"Song 2025","Claude-3-sonnet","Only reported prompt",200,109,"Top-1 Accuracy","Low risk",1,"Old",0,"Song 2025__13",109.5,201,0.544776119402985,0.17958557697508,0.0200613818399581
+51,"Song 2025","Claude-3-haiku","Only reported prompt",200,117,"Top-1 Accuracy","Low risk",1,"Old",0,"Song 2025__14",117.5,201,0.584577114427861,0.341591701727404,0.020486686202064
+52,"Song 2025","Gemini Pro","Only reported prompt",200,74,"Top-1 Accuracy","Low risk",1,"Old",0,"Song 2025__15",74.5,201,0.370646766169154,-0.529443182782061,0.0213279571318673
+53,"Song 2025","Llama-70b","Only reported prompt",200,106,"Top-1 Accuracy","Low risk",1,"Old",0,"Song 2025__16",106.5,201,0.529850746268657,0.119545150649783,0.0199716819435129
+316,"T. Reese 2026","OpenAI-o1-preview","Only reported prompt",5213,1230,"Top-1 Accuracy","High risk",0,"New",1,"T. Reese 2026__1",1230.5,5214,0.235999232834676,-1.17474023898931,0.0010637132947892
+319,"T. Reese 2026","Meditron3-70B","Only reported prompt",5213,990,"Top-1 Accuracy","High risk",0,"Old",0,"T. Reese 2026__2",990.5,5214,0.189969313387035,-1.45020958102895,0.00124636156664589
+322,"T. Reese 2026","Medfound-176B","Only reported prompt",5213,5,"Top-1 Accuracy","High risk",0,"Old",0,"T. Reese 2026__3",5.5,5214,0.00105485232067511,-6.85329909318608,0.182010175674378
+109,"Tekchandani 2025","GPT-4o","Only reported prompt",15,10,"Top-1 Accuracy","High risk",0,"New",1,"Tekchandani 2025__1",10.5,16,0.65625,0.646627164925052,0.277056277056277
+110,"Tekchandani 2025","Claude-3.7 Sonnet","Only reported prompt",15,10,"Top-1 Accuracy","High risk",0,"New",1,"Tekchandani 2025__2",10.5,16,0.65625,0.646627164925052,0.277056277056277
+111,"Tekchandani 2025","Gemini-2.0-Flash","Only reported prompt",15,8,"Top-1 Accuracy","High risk",0,"New",1,"Tekchandani 2025__3",8.5,16,0.53125,0.125163142954006,0.250980392156863
+56,"Tran 2025","GPT-4o","Only reported prompt",126,44,"Top-1 Accuracy","Low risk",1,"New",1,"Tran 2025__1",44.5,127,0.350393700787402,-0.617309104168441,0.0345931222335717
+57,"Tran 2025","Claude-3.5 sonnet","Only reported prompt",126,28,"Top-1 Accuracy","Low risk",1,"New",1,"Tran 2025__2",28.5,127,0.224409448818898,-1.24015246090344,0.045240003562205
+58,"Tran 2025","Gemini-1.5-Pro","Only reported prompt",126,33,"Top-1 Accuracy","Low risk",1,"New",1,"Tran 2025__3",33.5,127,0.263779527559055,-1.02641599746362,0.0405459334344321
+59,"Tran 2025","Perplexity Llama 3.1 Sonar/Default","Only reported prompt",126,34,"Top-1 Accuracy","Low risk",1,"New",1,"Tran 2025__4",34.5,127,0.271653543307087,-0.986249320481065,0.0397963180571876
+279,"Wang 2026","Qwen-32B","Only reported prompt",169,65,"Top-1 Accuracy","Low risk",1,"Old",0,"Wang 2026__1",65.5,170,0.385294117647059,-0.46713692876366,0.0248365535629497
+280,"Wang 2026","DeepSeek-V3","Only reported prompt",169,81,"Top-1 Accuracy","Low risk",1,"New",1,"Wang 2026__2",81.5,170,0.479411764705882,-0.0823995317670666,0.0235693736785553
+351,"Wang 2026","Llama 3.3–70B-Instruct","Only reported prompt",845,175,"Top-1 Accuracy","High risk",0,"New",1,"Wang 2026__3",175.5,846,0.207446808510638,-1.34038465981581,0.00718943000822195
+352,"Wang 2026","DeepSeek-R1","Only reported prompt",845,172,"Top-1 Accuracy","High risk",0,"New",1,"Wang 2026__4",172.5,846,0.203900709219858,-1.362090759379,0.00728188244407863
+355,"Wang 2026","Llama 3.3–70B-Instruct","Only reported prompt",200,24,"Top-1 Accuracy","Low risk",1,"New",1,"Wang 2026__5",24.5,201,0.121890547263682,-1.97464775882267,0.0464820489102156
+356,"Wang 2026","DeepSeek-R1","Only reported prompt",200,32,"Top-1 Accuracy","Low risk",1,"New",1,"Wang 2026__6",32.5,201,0.161691542288557,-1.64569566045672,0.036703948870121
+359,"Wang 2026","Llama 3.3–70B-Instruct","Only reported prompt",868,71,"Top-1 Accuracy","Low risk",1,"New",1,"Wang 2026__7",71.5,869,0.0822784810126582,-2.41178438495904,0.0152399324813118
+360,"Wang 2026","DeepSeek-R1","Only reported prompt",868,97,"Top-1 Accuracy","Low risk",1,"New",1,"Wang 2026__8",97.5,869,0.112197928653625,-2.06848429379941,0.0115525865363843
+311,"Xu 2026","OpenAI-o3-mini","Only reported prompt",22901,7548,"Top-1 Accuracy","High risk",0,"New",1,"Xu 2026__1",7548.5,22902,0.329600034931447,-0.709994593045849,0.000197608379912007
+312,"Xu 2026","DeepSeek-R1","Only reported prompt",22901,7344,"Top-1 Accuracy","High risk",0,"New",1,"Xu 2026__2",7344.5,22902,0.320692515937473,-0.750591103671903,0.00020043398701671
+313,"Xu 2026","OpenAI-o1-preview","Only reported prompt",22901,6916,"Top-1 Accuracy","High risk",0,"New",1,"Xu 2026__3",6916.5,22902,0.302004191773644,-0.837772200014251,0.000207138489153866
+314,"Xu 2026","GPT-4o","Only reported prompt",22901,5512,"Top-1 Accuracy","High risk",0,"New",1,"Xu 2026__4",5512.5,22902,0.24069950222688,-1.14884833502346,0.000238911861935608
+315,"Xu 2026","MedFound-176B","Only reported prompt",22901,5492,"Top-1 Accuracy","High risk",0,"Old",0,"Xu 2026__5",5492.5,22902,0.239826216051,-1.15363250896413,0.000239506357756765
+9,"Yang 2024","GPT-4","Only reported prompt",238,80,"Top-1 Accuracy","High risk",0,"Old",0,"Yang 2024__1",80.5,239,0.336820083682008,-0.677497408892818,0.0187315085134314
+10,"Yang 2024","GPT-3.5","Only reported prompt",238,59,"Top-1 Accuracy","High risk",0,"Old",0,"Yang 2024__2",59.5,239,0.248953974895398,-1.10419889537675,0.0223777533297442
+266,"Young 2025","GPT-4","Only reported prompt",61,8,"Top-1 Accuracy","High risk",0,"Old",0,"Young 2025__1",8.5,62,0.137096774193548,-1.83961549040569,0.136338647608576
+267,"Young 2025","Gemini Pro","Only reported prompt",61,5,"Top-1 Accuracy","High risk",0,"Old",0,"Young 2025__2",5.5,62,0.0887096774193548,-2.32949254591397,0.19951729686243
+201,"Zampatti 2024","GPT-4o","Only reported prompt",24,11,"Top-1 Accuracy","Low risk",1,"New",1,"Zampatti 2024__1",11.5,25,0.46,-0.160342650075179,0.161030595813205
+202,"Zampatti 2024","GPT-4","Only reported prompt",24,12,"Top-1 Accuracy","Low risk",1,"Old",0,"Zampatti 2024__2",12.5,25,0.5,0,0.16
+203,"Zampatti 2024","GPT-3.5","Only reported prompt",24,11,"Top-1 Accuracy","Low risk",1,"Old",0,"Zampatti 2024__3",11.5,25,0.46,-0.160342650075179,0.161030595813205
+204,"Zampatti 2024","Gemini","Only reported prompt",24,7,"Top-1 Accuracy","Low risk",1,"Old",0,"Zampatti 2024__4",7.5,25,0.3,-0.847297860387204,0.19047619047619
+17,"Zelin 2024","GPT-3.5","Prompt 1",30,11,"Top-1 Accuracy","High risk",0,"Old",0,"Zelin 2024__1",11.5,31,0.370967741935484,-0.528067430200497,0.138238573021182
+2,"Zhong 2025","ERNIE Bot","Only reported prompt",30,10,"Top-1 Accuracy","High risk",0,"Old",0,"Zhong 2025__1",10.5,31,0.338709677419355,-0.669049628980885,0.144018583042973
+3,"Zhong 2025","Qwen","Only reported prompt",30,9,"Top-1 Accuracy","High risk",0,"Old",0,"Zhong 2025__2",9.5,31,0.306451612903226,-0.816761136527122,0.151774785801714
+4,"Zhong 2025","GPT-3.5","Only reported prompt",30,11,"Top-1 Accuracy","High risk",0,"Old",0,"Zhong 2025__3",11.5,31,0.370967741935484,-0.528067430200497,0.138238573021182
+5,"Zhong 2025","GPT-4","Only reported prompt",30,14,"Top-1 Accuracy","High risk",0,"Old",0,"Zhong 2025__4",14.5,31,0.467741935483871,-0.129211731480006,0.12957157784744
+32,"Zhong 2025 1","GPT-4o","Only reported prompt",121,109,"Top-1 Accuracy","Low risk",1,"New",1,"Zhong 2025 1__1",109.5,122,0.897540983606557,2.1701959049483,0.0891324200913242
+33,"Zhong 2025 1","Qwen2.5:7b","Only reported prompt",121,60,"Top-1 Accuracy","Low risk",1,"New",1,"Zhong 2025 1__2",60.5,122,0.495901639344262,-0.0163938097756763,0.0327890882214607
+34,"Zhong 2025 1","Llama3.1:8b","Only reported prompt",121,60,"Top-1 Accuracy","Low risk",1,"New",1,"Zhong 2025 1__3",60.5,122,0.495901639344262,-0.0163938097756763,0.0327890882214607
+35,"Zhong 2025 1","Qwen2.5:72b","Only reported prompt",121,101,"Top-1 Accuracy","Low risk",1,"New",1,"Zhong 2025 1__4",101.5,122,0.831967213114754,1.59963391233748,0.0586327045536465
+36,"Zhong 2025 1","Llama3.1:70b","Only reported prompt",121,103,"Top-1 Accuracy","Low risk",1,"New",1,"Zhong 2025 1__5",103.5,122,0.848360655737705,1.72180088062114,0.0637158898028463
+345," Guo 2026","GPT-3.5-turbo","Only reported prompt",21,16,"Top-1 Accuracy","Low risk",1,"Old",0," Guo 2026__1",16.5,22,0.75,1.09861228866811,0.242424242424242
+346," Guo 2026","GPT-4o","Only reported prompt",21,15,"Top-1 Accuracy","Low risk",1,"New",1," Guo 2026__2",15.5,22,0.704545454545455,0.86903784702361,0.218362282878412
+347," Guo 2026","OpenAI-o1","Only reported prompt",21,17,"Top-1 Accuracy","Low risk",1,"New",1," Guo 2026__3",17.5,22,0.795454545454545,1.35812348415319,0.279365079365079

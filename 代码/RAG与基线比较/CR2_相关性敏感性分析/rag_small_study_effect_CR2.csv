@@ -1,0 +1,2 @@
+"analysis","effect_measure","estimate_conventional","CI_lower","CI_upper","statistic","p_value","rho","beta","SE_CR2","t_CR2","df_Satterthwaite","p_CR2","estimate_CR2","CI_lower_CR2","CI_upper_CR2","n_study_clusters","n_comparisons"
+"SE slope (small-study-effect test)","exp(beta_SE)",176.668657247653,21.0378096772774,1483.60570479921,4.76579438016489,1.88111024223581e-06,0,5.17427598525413,1.94218290260045,2.66415484263925,2.00497854207288,0.116429446868883,176.668657247653,0.042323640968923,737455.798677783,7,45

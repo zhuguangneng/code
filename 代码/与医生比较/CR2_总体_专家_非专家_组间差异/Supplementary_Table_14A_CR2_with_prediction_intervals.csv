@@ -1,0 +1,5 @@
+"Analysis","Articles","Analytic study clusters","Comparison pairs","Effect measure","Conventional estimate (95% CI)","Conventional p","CR2 estimate (95% CI)","95% prediction interval","CR2 t","Satterthwaite df","CR2 p"
+"Overall LLM vs clinicians",9,10,38,"OR","0.513 (0.232-1.132)","0.0982","0.513 (0.204-1.287)","0.042-6.244","-1.65","8.54","0.1342"
+"LLM vs domain-matched experts",6,7,24,"OR","0.276 (0.148-0.518)","<0.001","0.276 (0.123-0.623)","0.059-1.293","-4.05","5.07","0.0096"
+"LLM vs non-experts",3,3,14,"OR","2.167 (1.510-3.110)","<0.001","2.167 (0.968-4.855)","0.952-4.934","4.40","1.88","0.0538"
+"Non-experts vs experts",9,10,38,"Ratio of ORs","7.384 (3.084-17.677)","<0.001","7.384 (2.705-20.158)","Not applicable","5.32","4.44","0.0045"
